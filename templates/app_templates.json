@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Asistente de documentos (RAG)",
+    "app_type": "Asistente de documentación (RAG)",
+    "data_source": "Cargar documento",
+    "description": "Responde preguntas citando fragmentos de documentos cargados por el usuario.",
+    "prompt": "Respondé usando únicamente el contexto provisto. Si la respuesta no está en el contexto, indicá que no hay información suficiente y citá la fuente."
+  },
+  {
+    "name": "Analizador de reseñas",
+    "app_type": "Analizador de sentimientos",
+    "data_source": "Cargar documento",
+    "description": "Clasifica reseñas en positivas, neutras o negativas y resume los motivos principales.",
+    "prompt": "Analizá cada reseña, devolvé sentimiento, temas principales y una recomendación accionable en formato JSON."
+  },
+  {
+    "name": "Extractor de datos de facturas",
+    "app_type": "Extractor de entidades",
+    "data_source": "Cargar documento",
+    "description": "Extrae proveedor, fecha, importe y número de comprobante desde documentos.",
+    "prompt": "Extraé las entidades solicitadas y devolvé JSON válido. Si un campo no aparece, usá null."
+  },
+  {
+    "name": "Generador de contenido para redes",
+    "app_type": "Generador de contenido",
+    "data_source": "Ninguna (solo prompts)",
+    "description": "Genera variantes de publicaciones con tono configurable y llamada a la acción.",
+    "prompt": "Generá tres variantes breves con tono profesional, un gancho inicial y una llamada a la acción."
+  }
+]

@@ -1,0 +1,30 @@
+# Entorno y secretos
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Streamlit / Docker
+.streamlit/secrets.toml
+.dockerignore
+
+# Sistemas operativos / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Documentos y datos de ejemplo
+*.docx
+*.xlsx
+*.pptx

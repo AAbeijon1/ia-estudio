@@ -1,0 +1,8 @@
+services:
+  ia-studio:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      APP_NAME: "IA Studio Builder"
+    restart: unless-stopped
