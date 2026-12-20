@@ -1,8 +1,17 @@
 # ia-estudio
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 **IA Studio Builder** — un harness para diseñar y prototipar aplicaciones de IA al estilo de Google AI Studio.
 
 Este repositorio contiene una interfaz Streamlit para describir una aplicación de IA, elegir proveedor/modelo y generar una especificación lista para exportar, junto con un backend FastAPI para gestión de chats, generación y catálogo de plantillas.
+
+## Resultados
+
+- **De idea a especificación ejecutable:** convierte una descripción funcional en una propuesta de app de IA con proveedor, modelo, parámetros y prompts.
+- **Menos trabajo repetitivo:** plantillas y patrones reutilizables para chatbot, RAG, extracción y clasificación.
+- **Prototipado rápido:** Streamlit + FastAPI + Docker para validar el concepto antes de invertir en desarrollo.
+- **Salida portable:** exporta configuración y código base en JSON para continuar fuera del harness.
 
 ## Características
 
@@ -91,3 +100,7 @@ ia-estudio/
 - Las claves se leen de variables de entorno o se ingresan en la interfaz y no se persisten en disco.
 - `.env` está excluido por `.gitignore`.
 - Los endpoints del backend son de demostración y no envían datos a servicios externos.
+
+## Licencia
+
+MIT © 2026 Alejandro Abeijón. Ver [`LICENSE`](./LICENSE).
